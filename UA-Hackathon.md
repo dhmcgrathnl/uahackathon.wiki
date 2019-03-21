@@ -6,5 +6,5 @@ What are you looking for?
 
 [Java Instructions](https://github.com/dhmcgrathnl/uahackathon/wiki/Java-Instructions)
 
-[Arduino Instructions](arduino)
+[Arduino Instructions](https://github.com/dhmcgrathnl/uahackathon/wiki/Arduino-Instructions)
 
