@@ -4,7 +4,7 @@ What are you looking for?
 
 [Challenge Instructions](https://github.com/dhmcgrathnl/uahackathon)
 
-[Java Instructions](java.md)
+[Java Instructions](https://github.com/dhmcgrathnl/uahackathon/wiki/Java-Instructions)
 
 [Arduino Instructions](arduino)
 
