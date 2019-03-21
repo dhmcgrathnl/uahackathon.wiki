@@ -1,1 +1,2 @@
-Welcome to the uahackathon wiki!
+#### Java (Harder setup)
+[Java Instructions](java.md)
